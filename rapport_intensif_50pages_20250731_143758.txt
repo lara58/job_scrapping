@@ -1,0 +1,27 @@
+RAPPORT DE COMPARAISON INTENSIVE - 50 PAGES
+============================================================
+Date: 2025-07-31 14:37:58
+Durée totale: 601.41s (10.0 minutes)
+Pages testées: 50 par technologie
+
+BeautifulSoup:
+  Succès: True
+  Durée: 65.03s
+  Offres: 1000
+  Offres/seconde: 15.38
+  Pages/seconde: 0.77
+
+Scrapy:
+  Succès: True
+  Durée: 118.25s
+  Offres: 1000
+  Offres/seconde: 8.46
+  Pages/seconde: 0.42
+
+Selenium:
+  Succès: True
+  Durée: 367.81s
+  Offres: 1000
+  Offres/seconde: 2.72
+  Pages/seconde: 0.14
+
